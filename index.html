@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Multi Tool — ToDo / Weather / Recipes</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Multi Tool</h1>
+    <nav class="nav">
+      <button data-view="todo" class="active">To‑Do</button>
+      <button data-view="weather">Weather</button>
+      <button data-view="recipes">Recipes</button>
+        <button data-view="favorites">Favorites</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="todo" class="view">
+      <h2>To‑Do</h2>
+      <div class="todo-controls">
+        <input id="todo-input" placeholder="Add a task...">
+        <button id="todo-add">Add</button>
+      </div>
+      <ul id="todo-list"></ul>
+    </section>
+
+    <section id="weather" class="view hidden">
+      <h2>Weather</h2>
+      <div class="weather-controls">
+        <input id="weather-city" placeholder="Enter city name">
+        <button id="weather-search">Search</button>
+      </div>
+      <div id="weather-result" class="card"></div>
+    </section>
+
+    <section id="recipes" class="view hidden">
+      <h2>Recipes</h2>
+      <div class="recipes-controls">
+        <input id="recipe-input" placeholder="Search recipes by name">
+        <button id="recipe-search">Search</button>
+      </div>
+      <div id="recipes-list"></div>
+    </section>
+
+    <section id="favorites" class="view hidden">
+      <h2>Favorites</h2>
+      <div id="favorites-list" class="card muted">No favorites yet.</div>
+    </section>
+  </main>
+
+  <!-- Modal for recipe details -->
+  <div id="modal" class="modal hidden" aria-hidden="true">
+    <div id="modal-content" class="modal-content" role="dialog" aria-modal="true">
+      <button id="modal-close" class="modal-close">Close</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <footer>
+    <small>Vanilla JS demo — data from Open-Meteo and TheMealDB</small>
+  </footer>
+
+  <script src="js/todo.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/weather.js"></script>
+  <script src="js/recipes.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

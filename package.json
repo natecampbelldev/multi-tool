@@ -1,0 +1,11 @@
+{
+  "name": "multi-tool-vanilla",
+  "version": "1.0.0",
+  "description": "Vanilla JS site with To-Do, Weather, and Recipe tools",
+  "scripts": {
+    "start": "live-server --open=./index.html"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.0"
+  }
+}
